@@ -28,6 +28,7 @@ urlpatterns = [
     path('machinery/', include('machinery.urls')),
     path('enquiries/', include('enquiries.urls')),
     path('sellers/', include('sellers.urls')),
+    path('admin-panel/', include('admin_panel.urls')),
 ]
 
 if settings.DEBUG:

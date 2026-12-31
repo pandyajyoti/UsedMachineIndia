@@ -23,6 +23,7 @@ INSTALLED_APPS = [
     'machinery',
     'enquiries',
     'sellers',
+    'admin_panel',
 ]
 
 # Middleware
