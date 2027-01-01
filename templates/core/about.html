@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us | UsedMachineIndia{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <h1 class="fw-bold mb-3">About Used<span style="color: #f97316;">Machine</span>India</h1>
+                <p class="lead text-muted mb-4">
+                    UsedMachineIndia is a dedicated web-based marketplace built to connect industrial machinery buyers and sellers across India in one organized platform.
+                </p>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <i class="bi bi-shield-check fs-2 mb-2" style="color: #f97316;"></i>
+                            <h5 class="fw-bold">Organized Listings</h5>
+                            <p class="small text-muted mb-0">Clear specifications, pricing, and images so buyers can evaluate equipment quickly.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <i class="bi bi-chat-dots fs-2 mb-2" style="color: #f97316;"></i>
+                            <h5 class="fw-bold">Direct Enquiries</h5>
+                            <p class="small text-muted mb-0">Buyers can browse, search by requirement, and submit enquiries straight to sellers.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <i class="bi bi-speedometer2 fs-2 mb-2" style="color: #f97316;"></i>
+                            <h5 class="fw-bold">Managed Platform</h5>
+                            <p class="small text-muted mb-0">Centralized admin oversight for users, machinery listings, and buyer enquiries.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="/machinery/" class="btn btn-orange">Explore Machinery</a>
+                <a href="/contact/" class="btn btn-outline-dark ms-2">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

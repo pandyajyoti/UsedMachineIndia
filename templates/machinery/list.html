@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Machinery Catalogue | UsedMachineIndia{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <h1 class="fw-bold mb-2">Machinery Catalogue</h1>
+        <p class="text-muted mb-4">
+            {% if query %}Showing placeholder results for "<strong>{{ query }}</strong>".{% endif %}
+            {% if category %}Category filter: <strong>{{ category }}</strong>.{% endif %}
+            {% if not query and not category %}Browse preview — full listings and database filters arrive in upcoming weeks.{% endif %}
+        </p>
+        <div class="alert alert-info">
+            Catalogue listings are scheduled after the Week 2 public layout milestone.
+        </div>
+        <a href="/" class="btn btn-orange">Back to Home</a>
+    </div>
+</section>
+{% endblock %}

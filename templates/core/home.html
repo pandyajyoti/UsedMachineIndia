@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+
+{% block title %}UsedMachineIndia | Buy & Sell Used Industrial Machinery{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="py-5 text-white" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+    <div class="container py-4">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <h1 class="display-5 fw-bold mb-3">
+                    India's Marketplace for <span style="color: #f97316;">Used Industrial Machinery</span>
+                </h1>
+                <p class="lead text-light opacity-75 mb-4">
+                    Connect directly with verified machinery buyers and sellers. Browse specifications, compare prices, and send enquiries across India.
+                </p>
+
+                <!-- Search Entry Point -->
+                <form action="/machinery/" method="get" class="row g-2 mb-4">
+                    <div class="col-sm-8 col-md-7">
+                        <input type="text" name="q" class="form-control form-control-lg" placeholder="Search CNC, lathe, press, generator...">
+                    </div>
+                    <div class="col-sm-4 col-md-3">
+                        <button type="submit" class="btn btn-orange btn-lg w-100">
+                            <i class="bi bi-search me-1"></i> Search
+                        </button>
+                    </div>
+                </form>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="/machinery/" class="btn btn-light fw-semibold">Browse All Machinery</a>
+                    <a href="/accounts/register/seller/" class="btn btn-outline-light-custom">List Your Machinery</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Listing Categories -->
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold mb-0">Browse by Category</h2>
+            <a href="/machinery/" class="text-decoration-none fw-semibold" style="color: #f97316;">View All <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="row g-4">
+            {% for cat in categories %}
+            <div class="col-sm-6 col-lg-4">
+                <a href="/machinery/?category={{ cat.name|urlencode }}" class="text-decoration-none text-dark">
+                    <div class="card h-100 border-0 shadow-sm p-3">
+                        <div class="card-body d-flex align-items-start gap-3">
+                            <i class="bi {{ cat.icon }} fs-2" style="color: #f97316;"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">{{ cat.name }}</h5>
+                                <p class="text-muted small mb-0">{{ cat.desc }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- CTA Strip -->
+<section class="py-5 bg-white border-top">
+    <div class="container text-center">
+        <h3 class="fw-bold mb-2">Have Idle Machinery in Your Factory?</h3>
+        <p class="text-muted mb-4">Reach thousands of industrial buyers across India by listing your equipment on UsedMachineIndia.</p>
+        <a href="/seller-info/" class="btn btn-orange btn-lg px-4">Start Selling Today</a>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %}How It Works | UsedMachineIndia{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <h1 class="fw-bold text-center mb-2">How Used<span style="color: #f97316;">Machine</span>India Works</h1>
+        <p class="text-muted text-center mb-5">Simple steps for both industrial buyers and machinery sellers.</p>
+
+        <div class="row g-5">
+            <!-- Buyers -->
+            <div class="col-md-6">
+                <h3 class="fw-bold mb-3"><i class="bi bi-bag-check me-2" style="color: #f97316;"></i>For Buyers</h3>
+                <div class="card border-0 shadow-sm p-3 mb-3">
+                    <h6 class="fw-bold mb-1">1. Create a Buyer Account</h6>
+                    <p class="small text-muted mb-0">Register in a minute to manage your enquiries and saved requirements.</p>
+                </div>
+                <div class="card border-0 shadow-sm p-3 mb-3">
+                    <h6 class="fw-bold mb-1">2. Search & Compare</h6>
+                    <p class="small text-muted mb-0">Filter used industrial machines by category, specifications, and price.</p>
+                </div>
+                <div class="card border-0 shadow-sm p-3 mb-4">
+                    <h6 class="fw-bold mb-1">3. Send an Enquiry</h6>
+                    <p class="small text-muted mb-0">Submit your requirement directly on the listing page to connect with the seller.</p>
+                </div>
+                <a href="/accounts/register/buyer/" class="btn btn-dark">Register as Buyer</a>
+            </div>
+
+            <!-- Sellers -->
+            <div class="col-md-6">
+                <h3 class="fw-bold mb-3"><i class="bi bi-shop me-2" style="color: #f97316;"></i>For Sellers</h3>
+                <div class="card border-0 shadow-sm p-3 mb-3">
+                    <h6 class="fw-bold mb-1">1. Register as a Seller</h6>
+                    <p class="small text-muted mb-0">Set up your seller profile with business details and contact info.</p>
+                </div>
+                <div class="card border-0 shadow-sm p-3 mb-3">
+                    <h6 class="fw-bold mb-1">2. List Your Machinery</h6>
+                    <p class="small text-muted mb-0">Upload machine photos, technical specifications, condition, and asking price.</p>
+                </div>
+                <div class="card border-0 shadow-sm p-3 mb-4">
+                    <h6 class="fw-bold mb-1">3. Receive Buyer Enquiries</h6>
+                    <p class="small text-muted mb-0">Respond to interested buyers and close deals faster.</p>
+                </div>
+                <a href="/accounts/register/seller/" class="btn btn-orange">Register as Seller</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

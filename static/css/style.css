@@ -1,0 +1,86 @@
+:root {
+    --navy-dark: #0f172a;
+    --navy-light: #1e293b;
+    --accent-orange: #f97316;
+    --accent-orange-hover: #ea580c;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-light);
+    color: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: var(--navy-dark);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+}
+
+.navbar-custom .navbar-brand span {
+    color: var(--accent-orange);
+}
+
+.navbar-custom .nav-link {
+    color: #cbd5e1;
+    font-weight: 500;
+    padding: 0.5rem 0.85rem;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffffff;
+}
+
+/* Buttons */
+.btn-orange {
+    background-color: var(--accent-orange);
+    border-color: var(--accent-orange);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-orange:hover {
+    background-color: var(--accent-orange-hover);
+    border-color: var(--accent-orange-hover);
+    color: #ffffff;
+}
+
+.btn-outline-light-custom {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+}
+
+.btn-outline-light-custom:hover {
+    background-color: #ffffff;
+    color: var(--navy-dark);
+}
+
+/* Footer */
+.footer-custom {
+    background-color: var(--navy-dark);
+    color: #cbd5e1;
+}
+
+.footer-custom a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-custom a:hover {
+    color: var(--accent-orange);
+}

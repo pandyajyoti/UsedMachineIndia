@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}Seller Information | UsedMachineIndia{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <h1 class="fw-bold mb-3">Sell Your Used Machinery on <span style="color: #f97316;">UsedMachineIndia</span></h1>
+                <p class="lead text-muted mb-4">Turn your surplus or upgraded industrial equipment into capital by listing it directly for active buyers across India.</p>
+                <ul class="list-unstyled d-grid gap-2 mb-4">
+                    <li><i class="bi bi-check-circle-fill me-2" style="color: #f97316;"></i>Showcase multiple photos, technical specs, and asking price</li>
+                    <li><i class="bi bi-check-circle-fill me-2" style="color: #f97316;"></i>Receive direct enquiries from interested industrial buyers</li>
+                    <li><i class="bi bi-check-circle-fill me-2" style="color: #f97316;"></i>Manage your seller profile and listings from one place</li>
+                </ul>
+                <a href="/accounts/register/seller/" class="btn btn-orange btn-lg">Register as Seller</a>
+                <a href="/how-it-works/" class="btn btn-outline-dark btn-lg ms-2">How It Works</a>
+            </div>
+            <div class="col-lg-5">
+                <div class="card border-0 shadow-sm p-4 bg-white">
+                    <h5 class="fw-bold mb-3">What You Need to List</h5>
+                    <p class="small text-muted mb-2"><strong>1. Machine Details:</strong> Name, category, brand, year, and condition.</p>
+                    <p class="small text-muted mb-2"><strong>2. Specifications:</strong> Key technical specs and asking price.</p>
+                    <p class="small text-muted mb-0"><strong>3. Clear Photos:</strong> Recent images showing the machine from multiple angles.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
